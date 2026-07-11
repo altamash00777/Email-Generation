@@ -1,0 +1,16 @@
+# Environment
+.env
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated files
+generated_emails/
+
+# Streamlit cache (optional)
+.streamlit/
+
+# VS Code
+.vscode/

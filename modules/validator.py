@@ -29,7 +29,7 @@ def validate_dataframe(df):
     invalid_rows=[]
 
     for _, row in df.iterrows():
-        email=row["Email"]
+        email=row["email"]
 
         if validate_email_address(email):
          valid_rows.append(row)
@@ -47,10 +47,10 @@ def remove_duplicate_emails(df):
     Remove duplicate email addresses.
     Keeps the first occurrence.
     """
-    duplicate_count = df.duplicated(subset=["Email"]).sum()
+    duplicate_count = df.duplicated(subset=["email"]).sum()
 
     unique_df = df.drop_duplicates(
-        subset=["Email"],
+        subset=["email"],
         keep="first"
     )
 
